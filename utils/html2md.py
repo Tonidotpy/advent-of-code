@@ -40,7 +40,7 @@ def replaceUrl(article):
         tag.insert_after(f"]({tag['href']})")
 
 
-def htmlToMd(html):    
+def htmlToMd(html):
     swapBoldCode(html)
 
     replaceBold(html)
